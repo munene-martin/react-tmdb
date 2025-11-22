@@ -1,0 +1,25 @@
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+    border-bottom: 1px solid #ccc;
+}
+.navbar_emoji{
+    width: 20px;
+    height:20px;
+    margin-left: 5px;
+}
+.navbar >h1{
+    font-size: 25px;
+    /* color: ; */
+}
+.navbar_links{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-weight: 400;
+    color: white;
+    text-decoration: none;
+    padding: 0 10px;
+}

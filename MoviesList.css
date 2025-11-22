@@ -1,0 +1,48 @@
+.movie_list_header{
+     padding: 10px 30px;
+    margin-bottom: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between; /* optional */
+}
+
+.movie_list_heading{
+    font-size: 25px;
+    color: brown;
+}
+.movie_filter{
+    list-style: none;
+    font-size: 15px;
+    align-items: center;
+}
+.movie_filter_item{
+    padding: 5px;
+    cursor: pointer;
+}
+.movie_sorting{
+    display: flex;
+    border: none;
+    outline: none;
+    border-radius: 5px;
+    font-size: 15px;
+    font-weight: 500;
+    height: 30px;
+    padding: 0 5px;
+    margin: 0 10px;
+}
+.movielist_fs{
+   display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-left: auto; 
+
+/* push the whole control group to the far right of the header */
+.movielist_fs {
+    margin-left: auto;
+}
+
+/* make the select boxes a consistent minimum width */
+.movie_sorting {
+    min-width: 120px;
+}
+}

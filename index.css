@@ -1,0 +1,21 @@
+@font-face {
+  font-family: MomoTrustDisplay-Regular;
+  src: url(./assets/fonts/MomoTrustDisplay-Regular.ttf);
+}
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  background-color: 101010;
+  color:#251b1b;
+  font-family: MomoTrustDisplay-Regular, sans-serif;
+}
+.align_center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
